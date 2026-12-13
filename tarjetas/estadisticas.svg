@@ -11,7 +11,7 @@
   <text x="300" y="70" class="v" text-anchor="end">4</text>
   <text x="25" y="95" fill="#c7b0d6" style="font: 14px sans-serif">✎</text>
   <text x="50" y="95" class="e">Commits (este año):</text>
-  <text x="300" y="95" class="v" text-anchor="end">35</text>
+  <text x="300" y="95" class="v" text-anchor="end">36</text>
   <text x="25" y="120" fill="#c7b0d6" style="font: 14px sans-serif">⇄</text>
   <text x="50" y="120" class="e">Pull requests:</text>
   <text x="300" y="120" class="v" text-anchor="end">5</text>
